@@ -1,0 +1,118 @@
+/* ===== Base Page ===== */
+body {
+  background: #1f2a1f;
+  font-family: Georgia, serif;
+  color: #f5f1e6;
+}
+
+/* Subtle topo-map texture overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.08;
+  pointer-events: none;
+  background-image: url("https://www.transparenttextures.com/patterns/topography.png");
+}
+
+/* Main container */
+.guidebook {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+/* ===== Header ===== */
+.header {
+  text-align: center;
+  padding: 25px;
+  border: 2px solid #b87333;
+  background: linear-gradient(135deg, #7a3e1d, #1f3a2e);
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.header h1 {
+  font-family: "Brush Script MT", cursive;
+  font-size: 38px;
+  color: #f4c97a;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.header p {
+  font-style: italic;
+  color: #d8c6a3;
+  margin-top: 8px;
+}
+
+/* ===== Banner (mountain + forest feel) ===== */
+.banner {
+  height: 180px;
+  margin: 15px 0;
+  border: 3px solid #b87333;
+  background:
+    linear-gradient(to top, rgba(31,42,31,0.8), rgba(0,0,0,0.2)),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Falling leaves overlay */
+.banner::after {
+  content: "🍁 🍂 🍁 🍂 🍁";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  opacity: 0.6;
+  font-size: 18px;
+}
+
+/* ===== Wood Plank Sections ===== */
+.section {
+  margin: 15px 0;
+  padding: 15px;
+  border: 2px solid #8b5a2b;
+  background: linear-gradient(180deg, #6b4423, #4b2e1a);
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* Wood grain effect */
+.section::before {
+  content: "";
+  display: block;
+  opacity: 0.07;
+}
+
+/* Section headings */
+.section h2 {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #f4c97a;
+  margin-top: 0;
+  border-bottom: 1px dashed #caa15a;
+  padding-bottom: 5px;
+}
+
+/* Text */
+.section p, .section li {
+  color: #f1ead6;
+  line-height: 1.5;
+}
+
+/* Lists */
+.section ul {
+  padding-left: 20px;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  padding: 10px;
+  color: #d8c6a3;
+  font-style: italic;
+  border-top: 1px solid #b87333;
+}
